@@ -1,7 +1,15 @@
-- Os arquivos que devem ser enviados são somente do tipo [GERBER](https://en.wikipedia.org/wiki/Gerber_format)
+# Parte 1 - Gerar Arquivos Gerber
+
+Os arquivos que devem ser enviados são somente do tipo [GERBER](https://en.wikipedia.org/wiki/Gerber_format)
  - Todos os softwares geram esse formato, que é universal para a prototipagens de PCB
 
-- O envio deve conter os seguintes arquivo :
+Cada software possui uma forma diferente de gerar esses arquivos, seguir os seguintes tutorias dependendo do SW utilizado: 
+- Eagle : https://learn.sparkfun.com/tutorials/using-eagle-board-layout/generating-gerbers
+- Altium : http://www.micropress.com.br/wp-content/uploads/2015/12/gerando-gerber-no-altium-designer.pdf
+- UltiBoard : 
+- Orcad :  
+
+O envio deve conter os seguintes arquivo :
  
 | Descrição   |      Extensão   |  Pedido Simples | Pedido Completo |
 |----------|:--------------|------------|----------|-------------|
@@ -16,3 +24,28 @@
 | Photoplotter Info File | gpi| x | x |
 | Mill Layer | GML| x | x |
 | Top Paste | GTP| x | x |
+
+## Parte 1.1 - Verificação dos arquivos
+
+Antes do envio é necessário verificar se os arquivos gerados correspondem ao projeto original, para isso utilize o software [GERBV](https://sourceforge.net/projects/gerbv/), que permite importamos os arquivos gerbers e verificar sua integridade.
+
+- Tutorial : https://www.youtube.com/watch?v=kETHp73p6ks
+
+# Parte 2 - Upload dos arquivos 
+
+Após a verificação dos arquivos, devemos disponibilizar-los para download via sistema de upload de arquivos de sua preferência : 
+- DropBox
+- Google Drive
+- ...
+
+# Parte 3 - Gerar pedido via github
+
+## Conta github
+
+Para realizar o pedido de prototipagem é necessário que o aluno possua uma conta no github, para isso basta acessar o site e fazer o cadastro gratuitamente:
+ - https://github.com/join?source=header-home
+
+## Criar Issue 
+
+A segunda e última etapa se da na criação de um "chamado" que conterá informações básicas sobre o pedido, e também o aluno poderá acompanhar a evolução da prototipagem de sua placa (para isso deverá estar logado no github)
+ - https://github.com/NSEE/LPKF/issues/new
