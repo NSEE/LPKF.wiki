@@ -27,7 +27,7 @@ O envio deve conter os seguintes arquivo :
 
 ## Parte 1.1 - Verificação dos arquivos
 
-Antes do envio é necessário verificar se os arquivos gerados correspondem ao projeto original, para isso utilize o software [GERBV](https://sourceforge.net/projects/gerbv/), que permite importamos os arquivos gerbers e verificar sua integridade.
+Antes do envio é necessário verificar se os arquivos gerados correspondem ao projeto original, para isso utilize o software [GERBV](https://sourceforge.net/projects/gerbv/), que permite importarmos os arquivos gerbers e verificar sua integridade.
 
 - Tutorial : https://www.youtube.com/watch?v=kETHp73p6ks
 
@@ -50,7 +50,7 @@ Para realizar o pedido de prototipagem é necessário que o aluno possua uma con
 A última etapa se da na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido de prototipagem (para isso deverá estar logado no github). 
  - **https://github.com/NSEE/LPKF/issues/new**
 
-O título desse issue deve conter : Nome - RA - DATA-Prototipagem, por exemplo : 
- Rafael C. - 05.00703-8 - 16/5/2016
+O título desse issue deve conter : Nome - RA - Data alvo - Tipo , por exemplo : 
+ Rafael C. - 05.00703-8 - 16/5/2016 - Simples
 
 Na criação desse chamado, um padrão é carregado e nele o aluno deverá preencher as informações referentes a sua placa, inserir o link para download dos arquivos.
