@@ -3,7 +3,7 @@
 Os arquivos que devem ser enviados são somente do tipo [GERBER](https://en.wikipedia.org/wiki/Gerber_format)
  - Todos os softwares geram esse formato, que é universal para a prototipagens de PCB
 
-Cada software possui uma forma diferente de gerar esses arquivos, seguir os seguintes tutorias dependendo do SW utilizado: 
+Cada software possui uma forma diferente de gerar esses arquivos, a seguir os seguintes tutorias dependendo do SW utilizado: 
 - Eagle : https://learn.sparkfun.com/tutorials/using-eagle-board-layout/generating-gerbers
 - Altium : http://www.micropress.com.br/wp-content/uploads/2015/12/gerando-gerber-no-altium-designer.pdf
 - UltiBoard : 
@@ -33,7 +33,7 @@ Antes do envio é necessário verificar se os arquivos gerados correspondem ao p
 
 # Parte 2 - Upload dos arquivos 
 
-Após a verificação dos arquivos, devemos disponibilizar-los para download via sistema de upload de arquivos de sua preferência : 
+Após a verificação dos arquivos, deve-se disponibilizar-los para download via sistema de upload de arquivos de sua preferência : 
 - DropBox
 - Google Drive
 - ...
@@ -47,7 +47,7 @@ Para realizar o pedido de prototipagem é necessário que o aluno possua uma con
 
 ## Criar Issue 
 
-A última etapa se da na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido de prototipagem (para isso deverá estar logado no github). 
+A última etapa se dá na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido de prototipagem (para isso deverá estar logado no github). 
  - **https://github.com/NSEE/LPKF/issues/new**
 
 O título desse issue deve conter : Nome - RA - Data alvo - Tipo , por exemplo : 
