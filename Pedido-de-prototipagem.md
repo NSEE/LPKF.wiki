@@ -47,5 +47,5 @@ Para realizar o pedido de prototipagem é necessário que o aluno possua uma con
 
 ## Criar Issue 
 
-A segunda e última etapa se da na criação de um "chamado" que conterá informações básicas sobre o pedido, e também o aluno poderá acompanhar a evolução da prototipagem de sua placa (para isso deverá estar logado no github)
+A última etapa se da na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido, e também o aluno poderá acompanhar a evolução da prototipagem de sua placa (para isso deverá estar logado no github)
  - https://github.com/NSEE/LPKF/issues/new
