@@ -1,7 +1,3 @@
-# LPKF S62
-
-## Informações gerais
-
 - Manual do usuário : http://www.lpkfusa.com/datasheets/prototyping/s62.pdf
 - Tamanho máximo da PCB : **229 mm x 305 mm x 38 mm**
 - Resolução : **0.01 mil (0.25 μm)**
