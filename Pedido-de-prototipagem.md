@@ -51,6 +51,7 @@ A última etapa se da na criação de um "chamado" (issues) que conterá informa
  - **https://github.com/NSEE/LPKF/issues/new**
 
 O título desse issue deve conter : Nome - RA - Data alvo - Tipo , por exemplo : 
+
  Rafael C. - 05.00703-8 - 16/5/2016 - Simples
 
 Na criação desse chamado, um padrão é carregado e nele o aluno deverá preencher as informações referentes a sua placa, inserir o link para download dos arquivos.
