@@ -47,7 +47,7 @@ Para realizar o pedido de prototipagem é necessário que o aluno possua uma con
 
 ## Criar Issue 
 
-A última etapa se dá na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido de prototipagem (para isso deverá estar logado no github). 
+A última etapa se dá na criação de um "chamado" (issues) que conterá informações básicas sobre o pedido de prototipagem (**para isso deverá estar logado no github**). 
  - **https://github.com/NSEE/LPKF/issues/new**
 
 O título desse issue deve conter : Nome - RA - Data alvo - Tipo , por exemplo : 
