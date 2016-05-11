@@ -33,10 +33,13 @@ Antes do envio é necessário verificar se os arquivos gerados correspondem ao p
 
 # Parte 2 - Upload dos arquivos 
 
-Após a verificação dos arquivos, deve-se disponibilizar-los para download via sistema de upload de arquivos de sua preferência : 
+Após a verificação dos arquivos, deve-se disponibilizar-los para download via sistema de upload de arquivos de sua preferência (**Os arquivos devem estar compactados em um arquivo .zip**) :
+
 - DropBox
 - Google Drive
 - ...
+
+
 
 # Parte 3 - Gerar pedido via github
 
