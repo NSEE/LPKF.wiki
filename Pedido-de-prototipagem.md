@@ -6,12 +6,12 @@ Os arquivos que devem ser enviados são somente do tipo [GERBER](https://en.wiki
 Cada software possui uma forma diferente de gerar esses arquivos, a seguir os seguintes tutorias dependendo do SW utilizado: 
 - Eagle : https://learn.sparkfun.com/tutorials/using-eagle-board-layout/generating-gerbers
 - Altium : http://www.micropress.com.br/wp-content/uploads/2015/12/gerando-gerber-no-altium-designer.pdf
-- UltiBoard : 
+- UltiBoard : http://www.ni.com/tutorial/6952/en/
 - Orcad :  
 
 O envio deve conter os seguintes arquivo :
  
-| Descrição   |      Extensão   |  Pedido Simples | Pedido Completo |
+| Descrição   |  Extensão  (Eagle e Altium) |  Pedido Simples | Pedido Completo |
 |----------|:--------------|------------|----------|-------------|
 | Bottom Copper |  GBL | x | x |
 | Bottom Silkscreen |  GBO    |  | x|
